@@ -1,0 +1,5 @@
+dnspython==2.9.2
+psutil==7.2.2
+psycopg==3.3.9
+psycopg-binary==3.3.9
+pymongo==4.20.2
